@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "files_checked": 10,
+  "missing": [],
+  "added": [],
+  "changed": [],
+  "sha256_after": {
+    "altium\\modules\\modules.PrjPcb": "78c635a307c6e22f8fd75f04f2879d35816377b395bc1ece0d45b517cb96a26e",
+    "altium\\modules\\modules.PrjPcbStructure": "b2f2b4326812d4ccb8b44e3a41e2a8440fbaa493b49353bf5a08b08102a1b03c",
+    "altium\\modules\\History\\modules.~(1).PrjPcb.Zip": "ad8b2f66c09ff08f6aaef2a607e9588d35c4bac3559fdf93edf136efdb50230a",
+    "altium\\modules\\History\\modules.~(2).PrjPcb.Zip": "84c9069876ebc6e287d45b551db4e4aa8fec3ab95aaeabf0a6cb8710bbb70717",
+    "altium\\modules\\History\\modules.~(3).PrjPcb.Zip": "d05489559f2239db7299cc715240c41206118526199816605338848fada6f05c",
+    "altium\\modules\\SCHs\\main.SchDoc": "4a2d66f9b436b0eeb2076598f13759bd28d0cd81c12cd8440fd83de52b5b44a1",
+    "altium\\modules\\History\\SCHs\\main.~(1).SchDoc.Zip": "64e2b8a9f10f2aec0410632f92597190083f12af4e05131b4a65bc103f60f10f",
+    "altium\\modules\\History\\SCHs\\main.~(2).SchDoc.Zip": "c709646e0397acc55d537c5e6bef763830ca1459a0d741dee3fb47ff704d242b",
+    "altium\\modules\\History\\SCHs\\main.~(3).SchDoc.Zip": "a928493997f084b8ce0af1ff876ccf0d04bd5dc0b65406d4c8057e0c0a9c9894",
+    "altium\\modules\\SCHs\\__Previews\\main.SchDocPreview": "1f05b61ecce86814f86cc14535f06d8e191be429998146960b420a7a22f0c6a2"
+  }
+}

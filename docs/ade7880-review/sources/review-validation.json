@@ -1,0 +1,16 @@
+{
+  "version": "1.3",
+  "pdf_pages": 53,
+  "pdf_bytes": 2110581,
+  "pdf_sha256": "c6a5d599854e5ab35197e9cd3f797d4f9c50e26e5ef106f58745dae443174606",
+  "current_range_cases_checked": 98,
+  "printed_current_range_rows_checked": 120,
+  "total_tables_reviewed": 25,
+  "ct_source_table_visually_checked": true,
+  "all_49_integer_ranges_covered_in_both_CF_tables": true,
+  "independent_decimal_checks_passed": true,
+  "latex_no_overfull_or_missing_glyphs": true,
+  "visual_review": "All table pages and source-table crop reviewed; final worked-example and updated component-table pages rendered with Poppler and inspected.",
+  "altium_hashes_unchanged": true,
+  "altium_files_checked": 10
+}

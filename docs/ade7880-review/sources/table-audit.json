@@ -1,0 +1,21 @@
+{
+  "version": "1.3",
+  "passed": true,
+  "manufacturer_models_checked": 5,
+  "current_range_cases_checked": 98,
+  "printed_current_range_rows_checked": 120,
+  "generic_ADC_cases_checked": 392,
+  "conditional_CT_scenarios_checked": 10,
+  "filter_cases_checked": 5,
+  "retained_numeric_table_cells_checked": 44,
+  "table_inventory": {
+    "report.tex": 7,
+    "component-detail.tex": 5,
+    "ferrite-detail.tex": 1,
+    "current-range-guide.tex": 2,
+    "generated_tables": 10
+  },
+  "minimum_ADC_margin": 0.20065599999999983,
+  "maximum_half_burden_CTmax_power_W": 0.019764,
+  "scope": "Decimal recalculation, model/ratio/turn metadata, CSV-to-TeX cell comparison; source table checked visually. Hardware accuracy not validated."
+}

@@ -1,0 +1,6 @@
+﻿model,rated_A,N,burden_ohm,max_A,dcr_ohm,primary_turns_assumed,secondary_turns_nominal_equivalent,current_ratio_Ip_to_Is,winding_ratio_Np_to_Ns,ratio_status,source_page,source_url
+AQ-1020-FL,20,1000,15,40,78,1,1000,1000:1,1:1000,manufacturer nominal; one primary pass,1,https://talema.com/wp-content/uploads/datasheets/AQ.pdf
+AQ-1020,20,1000,15,40,24,1,1000,1000:1,1:1000,manufacturer nominal; one primary pass,1,https://talema.com/wp-content/uploads/datasheets/AQ.pdf
+AQ-2532,32,2500,25,50,130,1,2500,2500:1,1:2500,manufacturer nominal; one primary pass,1,https://talema.com/wp-content/uploads/datasheets/AQ.pdf
+AQ-2563,63,2500,33,75,85,1,2500,2500:1,1:2500,manufacturer nominal; one primary pass,1,https://talema.com/wp-content/uploads/datasheets/AQ.pdf
+AQ-25125,125,2500,50,150,95,1,2500,2500:1,1:2500,manufacturer nominal; one primary pass,1,https://talema.com/wp-content/uploads/datasheets/AQ.pdf

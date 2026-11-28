@@ -1,0 +1,18 @@
+{
+  "assumptions": [
+    "G=1",
+    "sinusoidal inputs for RMS examples",
+    "ideal CT/PT",
+    "Fr low-frequency impedance negligible",
+    "ADC input impedance infinite",
+    "nominal R/C; no transformer phase or digital ADC response"
+  ],
+  "burden_ohm": 24.8,
+  "CT_N1500_unconfirmed_I_FS_RMS_A": 21.384277656851236,
+  "CT_N1500_unconfirmed_I_40A_peak_V": 0.9352665692494069,
+  "PT_6Vrms_ADC_peak_V": 0.2495670992423109,
+  "PT_12Vrms_ADC_peak_V": 0.4991341984846218,
+  "PT_secondary_max_rms_at_ADC_0p5V": 12.020815280171307,
+  "phase_delta_50_deg": -0.033984248361273485,
+  "phase_only_error_50Hz_PF0p5_percent": 0.10271675018609372
+}

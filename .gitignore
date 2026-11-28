@@ -29,6 +29,12 @@ Thumbs.db
 Desktop.ini
 .DS_Store
 
-# Keep design sources, variants, libraries, models, and datasheets tracked.
+# Local third-party datasheet copies. See datasheets/README.md for sources.
+/datasheets/ADE7880.pdf
+/datasheets/ADE7880_RevC.pdf
+/datasheets/ds18b20.pdf
+/datasheets/lcd016n002bcfhet.pdf
+
+# Keep design sources, variants, libraries, and models tracked.
 # Do not ignore .PrjPcb, .SchDoc, .PcbDoc, .PrjPcbVariants, .OutJob,
 # .SchLib, .PcbLib, .IntLib, .STEP/.STP, .PDF, or .ZIP globally.
